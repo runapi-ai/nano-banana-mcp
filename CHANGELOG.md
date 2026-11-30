@@ -1,5 +1,15 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/nano-banana-mcp/releases/tag/v0.3.0) - 2026-11-30
+
+### Added
+- Support nano-banana-2.1 for single-image generation and editing at 1K, 2K, and 4K.
+
+### Changed
+- Use the shared Zod 4 schema builder from MCP core and remove the unused direct Zod dependency from this model server manifest. MCP core requires Zod 4.6.6 or newer. Zod 3.x has no patch for GHSA-mrhx-c7xc-m3w5.
+- The nano-banana-edit edit_image contract now accepts 1 to 10 source_image_urls, matching the service limit.
+
+
 ## [v0.2.1](https://github.com/runapi-ai/nano-banana-mcp/releases/tag/v0.2.1) - 2026-10-22
 
 ### Fixed
